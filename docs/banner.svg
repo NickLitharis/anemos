@@ -1,0 +1,19 @@
+<svg viewBox="0 0 1280 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+  <title id="t">Anemos</title>
+  <desc id="d">Anemos: an open-source OS, written from scratch and judged against Windows XP.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2447"/>
+      <stop offset="1" stop-color="#1b6aa3"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1280" height="280" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="280" fill="url(#sky)"/>
+    <path d="M-20 230 C 300 190, 600 260, 900 215 S 1200 190, 1300 205" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2"/>
+    <g font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+      <text x="640" y="140" font-size="104" font-weight="700" fill="#ffffff" letter-spacing="-2">Anemos</text>
+      <text x="640" y="188" font-size="24" fill="#d6e8fa">An open-source OS, written from scratch and judged against Windows XP.</text>
+    </g>
+  </g>
+</svg>
