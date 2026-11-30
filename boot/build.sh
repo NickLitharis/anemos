@@ -24,11 +24,11 @@ for tool in "$CC" "$LD" genisoimage make curl sha256sum tar timeout "$QEMU"; do
 done
 
 if ! "$CC" --version | head -n 1 | grep -Fq '23.1.3'; then
-    printf 'AK3 requires pinned clang 23.1.3: %s\n' "$CC" >&2
+    printf 'AK kernel build requires pinned clang 23.1.3: %s\n' "$CC" >&2
     exit 1
 fi
 if ! "$LD" --version | head -n 1 | grep -Fq '23.1.3'; then
-    printf 'AK3 requires pinned ld.lld 23.1.3: %s\n' "$LD" >&2
+    printf 'AK kernel build requires pinned ld.lld 23.1.3: %s\n' "$LD" >&2
     exit 1
 fi
 
@@ -127,4 +127,4 @@ if ! tr -d '\r' < "$SERIAL_LOG" | grep -Fxq 'AK6: wait cancellation tests ok'; t
     printf 'Missing serial output "AK6: wait cancellation tests ok"; see %s and %s\n' "$SERIAL_LOG" "$QEMU_LOG" >&2
     exit 1
 fi
-printf 'AK5 passed: %s\n' "$SERIAL_LOG"
+printf 'AK6 passed: %s\n' "$SERIAL_LOG"

@@ -26,6 +26,19 @@ record of what changed.
   and a fixed 64-KiB kernel heap with splitting/coalescing. The QEMU gate checks
   page reuse, aliases, heap exhaustion/reuse, then AK2 timer and fault handling.
 
+- **AK4 — execution and synchronization.** Added cooperative switching, timer
+  preemption, semaphores, timed waits and idle wakeup. QEMU gates cover slot
+  exhaustion and reuse; negative controls verify semaphore wakeup, reclamation
+  and idle behavior.
+
+- **AK5 — processes and system-call boundary.** Added isolated process roots, a bounded
+  static ELF64 loader, CPL3 execution, page-permission checks and a bounded user-buffer
+  syscall with invalid-range rejection.
+
+- **AK6 — kernel services.** Added fixed-capacity events, generation-checked handles,
+  rights, reference-counted close, timed waits and wait cancellation. Timer objects,
+  IPC, per-process handle tables and user-visible security remain unimplemented.
+
 - **K3 — frame path.** NDIS packet-filter set, MAC query, a `ProtocolReceivePacket`
   handler that counts received frames and ARP replies, and an ARP request transmitted
   with `NdisSend`. `anemos/net/kernel/build.sh` produces a 68,608-byte `anemosnet.sys`

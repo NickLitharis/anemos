@@ -155,10 +155,10 @@ Each phase begins only when the previous gate passes.
 | **AK8 — XP compatibility surface** | ⏳ Implement prioritized documented/observable NT-compatible system calls, exports and driver ABI; differential tests against XP. Do not promise undocumented internal identity. |
 | **AK9 — network integration** | ⏳ Integrate independently licensed networking behind Anemos-owned kernel interfaces; XP NDIS/TDI experiments remain reference evidence, not the Anemos kernel. |
 
-AK0–AK5 have passing QEMU gates for the implemented slices. AK5 now includes
-bounded process address spaces, executable loading and a user-buffer syscall
-with checked one-page copy-in. SMP and general I/O remain out of scope. Do not
-extend the XP-only network driver as a substitute for kernel work.
+AK0–AK6 have passing QEMU gates for the implemented slices. AK5 now includes
+bounded process address spaces, executable loading and a user-buffer syscall with
+checked one-page copy-in. AK6 remains partial; SMP and general I/O remain out of
+scope. Do not extend the XP-only network driver as a substitute for kernel work.
 
 P1 comes before P2 because it needs no VM, so the runner gets exercised cheaply before it
 is asked to judge anything hard.

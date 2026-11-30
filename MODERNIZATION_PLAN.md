@@ -1,4 +1,4 @@
-> **SUPERSEDED.** This document has been replaced by [`PLAN.md`](../PLAN.md).
+> **SUPERSEDED.** This document has been replaced by [`PLAN.md`](PLAN.md).
 > Kept for history only. Where it disagrees with PLAN.md, PLAN.md wins.
 
 # XP SP1 Modernization — Master Plan
